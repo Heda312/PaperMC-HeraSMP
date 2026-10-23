@@ -2,24 +2,30 @@
 header-footer:
   enabled: true
   designs:
-    world-test:
-      display-condition: "%world%=test"
-      header:
-        - "Test header in world 'test'"
-      footer:
-        - "Test footer in world 'test'"
-
-    default:
+    lobby:
+      display-condition: "%world%=lobby"
       header:
         - ""
-        - "<gradient:#00D4FF:#8B5CF6><bold>Hera SMP</bold></gradient>"
-        - "&7Economy SMP & SkyBlock"
+        - "<gradient:#00D4FF:#8B5CF6><bold>HERA SMP</bold></gradient>"
+        - "&7Welcome to the Lobby"
         - ""
       footer:
-        - ""
+        - "&7Pilih mode permainan untuk memulai"
         - "&7Online: &f%online%"
+        - "&bDiscord: discord.gg/blabla"
+        - ""
+
+    survival:
+      display-condition: "%world%=world;%world%=world_nether;%world%=world_the_end"
+      header:
+        - ""
+        - "<gradient:#00D4FF:#8B5CF6><bold>HERA SMP</bold></gradient>"
+        - "&aSurvival SMP &8| &7Build your story"
+        - ""
+      footer:
+        - "&7Balance: &a$%vault_eco_balance_formatted%"
         - "&7Ping: &f%ping%ms"
-        - "&7Discord: &bdiscord.gg/blabla"
+        - "&bDiscord: discord.gg/blabla"
         - ""
 
 # https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting
@@ -84,20 +90,37 @@ scoreboard:
   hidden-by-default: false
   delay-on-join-milliseconds: 0
   scoreboards:
-    scoreboard-1.20.3+:
-      title: "<gradient:#00D4FF:#8B5CF6><bold>Hera SMP</bold></gradient>"
-      #display-condition: "%player-version-id%>=765;%bedrock%=false" # Only display it to players using 1.20.3+ AND NOT bedrock edition
+    lobby:
+      title: "<gradient:#00D4FF:#8B5CF6><bold>HERA SMP</bold></gradient>"
+      display-condition: "%world%=lobby"
       lines:
         - "&8&m----------------"
-        - "&b&lPLAYER"
-        - "&7Nama: &f%player%"
+        - "&b&lWELCOME"
+        - "&7Halo, &f%player%"
         - "&7Rank: &f%luckperms-prefix%"
         - ""
-        - "&a&lECONOMY"
-        - "&7Saldo: &a$%vault_eco_balance_formatted%"
+        - "&e&lGAME MODES"
+        - "&7• &aSurvival SMP"
+        - "&7• &bSkyBlock"
         - ""
-        - "&e&lSERVER"
-        - "&7Mode: &f%world%"
+        - "&e&lSERVER INFO"
+        - "&7Online: &f%online%"
+        - "&7Ping: &f%ping%ms"
+        - "&8&m----------------"
+
+    survival:
+      title: "<gradient:#00D4FF:#8B5CF6><bold>HERA SMP</bold></gradient>"
+      display-condition: "%world%=world;%world%=world_nether;%world%=world_the_end"
+      lines:
+        - "&8&m----------------"
+        - "&a&lSURVIVAL"
+        - "&7Player: &f%player%"
+        - "&7Rank: &f%luckperms-prefix%"
+        - ""
+        - "&6&lECONOMY"
+        - "&7Balance: &a$%vault_eco_balance_formatted%"
+        - ""
+        - "&e&lSERVER INFO"
         - "&7Online: &f%online%"
         - "&7Ping: &f%ping%ms"
         - "&8&m----------------"

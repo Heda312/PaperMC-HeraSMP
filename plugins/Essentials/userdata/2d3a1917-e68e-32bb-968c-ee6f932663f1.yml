@@ -1,3 +1,6 @@
+npc: false
+last-account-name: Azura1324
+money: '0'
 teleportenabled: true
 teleportauto: false
 godmode: false
@@ -7,7 +10,6 @@ jailed: false
 ip-address: 192.168.1.7
 afk: false
 socialspy: false
-npc: false
 powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
@@ -17,15 +19,13 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1792761404150
-  login: 1792760918883
-money: '0'
-last-account-name: Azura1324
+  logout: 1792768742894
+  login: 1792768737502
 logoutlocation:
-  world: fa88482f-edd9-44a4-a29b-605bc05e7465
-  world-name: world
-  x: -593.1146093637199
-  y: 64.0
-  z: 54.58968594000207
-  yaw: 142.19921875
-  pitch: 9.449949264526367
+  world: 7c11e944-9bcc-450a-9229-d0856625a784
+  world-name: lobby
+  x: 0.5
+  y: 86.0
+  z: 0.5
+  yaw: 90.4487533569336
+  pitch: -0.4500346779823303
