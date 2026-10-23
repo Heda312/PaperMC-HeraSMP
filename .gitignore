@@ -1,51 +1,36 @@
-.gradle/
-build/
 
-# Eclipse stuff
-.classpath
-.project
-.settings/
+# Paper server binaries
+paper-*.jar
+# server.jar
 
-# VSCode stuff
-.vscode/
+# World data
+world/
+world_nether/
+world_the_end/
 
-# netbeans
-nbproject/
-nbactions.xml
-
-# vim
-.*.sw[a-p]
-
-# various other potential build files
-bin/
-dist/
-manifest.mf
-
-# Mac filesystem dust
-.DS_Store/
-.DS_Store
-
-# intellij
-*.iml
-*.ipr
-*.iws
-.idea/
-out/
-
-# JetBrains Fleet
-.fleet/
-
-# Linux temp files
-*~
-
-# other stuff
-run/
+# Runtime data
 logs/
+crash-reports/
+cache/
+versions/
 
-!gradle/wrapper/gradle-wrapper.jar
+# Plugin binaries and generated data
+plugins/*.jar
+plugins/.paper-remapped/
+plugins/bStats/
 
-test-plugin.settings.gradle.kts
-paper-generator.settings.gradle.kts
+# Backups and archives
+backups/
+*.zip
+*.tar
+*.tar.gz
 
-# Don't track patched vanilla submodules
-paper-server/src/minecraft/
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Sensitive configuration
+# Uncomment if these files contain private data
+# ops.json
+# whitelist.json
+# banned-ips.json

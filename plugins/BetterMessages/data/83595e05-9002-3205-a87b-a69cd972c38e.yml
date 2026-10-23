@@ -1,0 +1,11 @@
+entered-nether: 0
+messages:
+  entered-nether: ''
+  quit: ''
+  join: ''
+  first-join: ''
+  switch-to-survival: ''
+quit: 2
+join: 4
+first-join: 4
+switch-to-survival: 0
