@@ -4,3 +4,25 @@
 1792735758474:gamemode creative Heda
 1792735935766:stop
 1792759929631:whitelist off
+1792760436368:stop
+1792760873666:papi ecloud download Player
+1792760878607:papi ecloud download Vault
+1792760885187:papi ecloud download LuckPerms
+1792760891019:papi reload
+1792760933759:papi parse me %player_name%
+1792760965848:gamemode c
+1792760971499:gamemode c Azura1324
+1792760984771:papi parse me Azura1324
+1792760994860:papi parse Azura1324 %player_name%
+1792761009901:papi parse Azura1324 %vault_eco_balance_formatted%
+1792761019872:papi ecloud download Vault
+1792761027006:papi ecloud download LuckPerms
+1792761031843:papi reload
+1792761062340:tab reload
+1792761316680:gamemode c Azura1324
+1792761334683:weather 1
+1792761344345:weather world sun
+1792761360376:gamemode s
+1792761364983:gamemode s Azura1324
+1792761493949:exit
+1792761496743:stop
