@@ -15,9 +15,9 @@ cache/
 versions/
 
 # Plugin binaries and generated data
-plugins/*.jar
-plugins/.paper-remapped/
-plugins/bStats/
+# plugins/*.jar
+# plugins/.paper-remapped/
+# plugins/bStats/
 
 # Backups and archives
 backups/
