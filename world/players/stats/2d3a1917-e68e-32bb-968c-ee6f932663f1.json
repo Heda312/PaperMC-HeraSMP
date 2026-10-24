@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:sunflower": 99
+    },
+    "minecraft:mined": {
+      "minecraft:grass_block": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 1,
+      "minecraft:allium": 5,
+      "minecraft:sunflower": 171,
+      "minecraft:wheat_seeds": 14
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 23114,
+      "minecraft:walk_one_cm": 28321,
+      "minecraft:leave_game": 27,
+      "minecraft:walk_under_water_one_cm": 4309,
+      "minecraft:damage_taken": 400,
+      "minecraft:play_time": 34062,
+      "minecraft:damage_dealt": 142,
+      "minecraft:jump": 65,
+      "minecraft:time_since_death": 23092,
+      "minecraft:drop": 99,
+      "minecraft:sprint_one_cm": 12031,
+      "minecraft:fall_one_cm": 1387,
+      "minecraft:total_world_time": 34062,
+      "minecraft:fly_one_cm": 24806,
+      "minecraft:walk_on_water_one_cm": 106,
+      "minecraft:crouch_one_cm": 84,
+      "minecraft:sneak_time": 106,
+      "minecraft:deaths": 1
+    }
+  },
+  "DataVersion": 5023
+}

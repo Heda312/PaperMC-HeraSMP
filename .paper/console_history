@@ -26,3 +26,68 @@
 1792761364983:gamemode s Azura1324
 1792761493949:exit
 1792761496743:stop
+1792764627804:papi ecloud download player
+1792764636790:papi ecloud download Vault
+1792764643403:papi ecloud download LuckPerms
+1792764649863:papi reload
+1792764655293:tab reload
+1792764662050:mv list
+1792765051719:mv create lobby normal -g VoidGen
+1792765062371:mvtp lobby
+1792765088630:mv list
+1792765172324:gamemode c Azura1324
+1792765181630:mvtp lobby
+1792765190101:mvtp Azura1324 lobby
+1792765211491:gamemode c Azura1324
+1792765386508:stop
+1792765859005:op Azura1324
+1792766077195:res[21:32:53 INFO]: Azura1324 issued server command: //paste
+1792766077270:[21:33:01 WARN]: [spark] Timed out waiting for world statistics
+1792766077293:[21:33:11 WARN]: [spark] Timed out waiting for world statistics
+1792766077311:[21:33:21 WARN]: [spark] Timed out waiting for world statistics
+1792766077334:[21:33:31 WARN]: [spark] Timed out waiting for world statistics
+1792766077351:[21:33:39 WARN]: [spark] Timed out waiting for world statistics
+1792766077367:[21:33:41 WARN]: [spark] Timed out waiting for world statistics
+1792766110399:tps
+1792766119470:spark healthreport
+1792766178176:schem load lobby.schem
+1792766198409:/paste
+1792766393812:reload
+1792766409037:mv gens
+1792766445473:mv remove lobby
+1792766450886:mv confirm
+1792766464980:mv create lobby
+1792766486033:mv create lobby normal -g VoidGen
+1792766500514:mv create lobby_void normal -g VoidGen
+1792766517040:mv list
+1792766544619:gamemode c Azura1324
+1792766559503:mvtp lobby_void
+1792766566648:mvtp Azura1324 lobby_void
+1792766590917:mv remove lobby
+1792766628036:mv create lobby normal -g VoidGen
+1792766637815:mv list
+1792766641594:stop
+1792766678185:mv list
+1792766692414:mv create lobby normal -g VoidGen
+1792766709676:mv delete lobby
+1792766743419:mv list
+1792766765884:mv create lobby normal -g VoidGen
+1792766831658:mv list
+1792766842975:gamemode creative *
+1792766868306:mv list
+1792766875435:mvtp lobby
+1792766880532:mvtp * lobby
+1792766885484:mvtp Azura1324 lobby
+1792766897527:gamemode creative *
+1792767361557:mvtp lobby
+1792767700398:op Azura1324
+1792767764731:stop
+1792767841266:essentials
+1792767863785:help essentials
+1792767869123:?
+1792768102226:stop
+1792768163530:setspawn
+1792768211516:setspawn Azura1324
+1792768371385:reload
+1792768396749:stop
+1792768694611:essentials reload

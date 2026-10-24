@@ -1,12 +1,14 @@
 
+
 # Paper server binaries
 paper-*.jar
+.paper
 # server.jar
 
 # World data
-world/
-world_nether/
-world_the_end/
+# world/
+# world_nether/
+# world_the_end/
 
 # Runtime data
 logs/
