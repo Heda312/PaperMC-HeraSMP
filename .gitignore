@@ -1,7 +1,7 @@
 
 
 # Paper server binaries
-paper-*.jar
+# paper-*.jar
 .paper
 # server.jar
 
@@ -17,7 +17,7 @@ cache/
 versions/
 
 # Plugin binaries and generated data
-plugins/*.jar
+# plugins/*.jar
 # plugins/.paper-remapped/
 # plugins/bStats/
 
