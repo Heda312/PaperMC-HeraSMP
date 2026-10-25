@@ -28,7 +28,7 @@ npcs:
       RIGHT_CLICK:
         '1':
           action: player_command
-          value: back
+          value: survivalreturn
   cf0d51a3-2ca5-4593-99cf-49584f7e650e:
     name: SkyBlock
     creator: 00000000-0000-0000-0000-000000000000
